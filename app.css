@@ -190,3 +190,5 @@ a.b2,a.b1{color:#fff;text-decoration:none}a.b1{color:#111}.ck[aria-pressed=true]
 .meses{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}.meses button{min-height:44px;font-size:15px;font-weight:700;background:var(--card);color:var(--soft);border-radius:0}.meses [aria-pressed=true]{background:#fff;color:#111}
 .sync{position:fixed;top:8px;right:10px;background:var(--gold);color:#111;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;z-index:9}
 .msg{overflow-wrap:anywhere}
+.presb,.presr{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:12px}.presr h4{margin:4px 0 -6px;font-size:15px}
+.presb .good{color:var(--ok,#8fd694)}
