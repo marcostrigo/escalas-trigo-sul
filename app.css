@@ -131,7 +131,7 @@ textarea.tall{min-height:190px;background:#0f0f0f}
 .views{display:grid;gap:10px;align-content:start}.views h2{font-size:18px;font-weight:800}.views .note{margin:0}.views .acts button{flex:1 1 90px}
 .mini{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#000;border-bottom:1px solid var(--line);font-weight:800;font-size:15px;letter-spacing:.06em}.mini i:not(.pic){width:34px;height:34px;border-radius:50%;background:var(--gold);display:grid;place-items:center;flex:none}.mini i:not(.pic) svg{height:26px;width:16px}.mini>span{border-bottom:2px solid var(--gold);padding-bottom:2px;margin-right:auto}.mini .pic{width:38px;height:38px}
 #bar .roles{margin:10px 14px 0}#bar .roles{grid-template-columns:1fr 1fr}
-.clean header,.clean [for=selv],.clean:not(.geral) [for=selm],.clean:not(.teste) [data-a=exfoto],.clean:not(.teste) [data-a=claim],.clean [data-a=invite]{display:none}
+.clean header,.clean [for=selv],.clean:not(.teste) [data-a=exfoto],.clean:not(.teste) [data-a=claim],.clean [data-a=invite]{display:none}
 .clean .page{padding:0 0 24px;gap:20px;display:block}.clean .views{padding:18px 16px;border-top:6px solid #2b2b2b;margin-top:0}
 .clean .app{border:0;border-radius:0;overflow:visible;min-height:100vh;min-height:100dvh;background:var(--bg)}.clean .scr{flex:1}
 @media(min-width:860px){.clean .page{max-width:430px;padding-top:24px}.clean .app{height:min(820px,calc(100vh - 48px));min-height:0;border:9px solid #2b2b2b;border-radius:40px;overflow:hidden;position:static}.clean .views{border:0}.views{grid-column:1}}
@@ -186,3 +186,7 @@ body.real{background:var(--bg)}.real .app{max-width:520px;margin:0 auto;border:0
 .prox{border:2px solid var(--gold);border-radius:16px;padding:16px;display:grid;gap:8px;background:#1d180a}.prox h2{font-size:25px;font-weight:800;line-height:1.15}.prox p{font-size:16px}.prox .q{color:var(--gold);font-weight:700}
 .stk{display:grid;gap:14px}.spin{display:grid;place-items:center;min-height:60vh;color:var(--soft);font-weight:600}.errm{color:var(--red);font-weight:600;font-size:15px}.busy{opacity:.55;pointer-events:none}
 a.b2,a.b1{color:#fff;text-decoration:none}a.b1{color:#111}.ck[aria-pressed=true] i svg{color:#111!important}
+
+.meses{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:12px;overflow:hidden}.meses button{min-height:44px;font-size:15px;font-weight:700;background:var(--card);color:var(--soft);border-radius:0}.meses [aria-pressed=true]{background:#fff;color:#111}
+.sync{position:fixed;top:8px;right:10px;background:var(--gold);color:#111;font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;z-index:9}
+.msg{overflow-wrap:anywhere}

@@ -8,16 +8,17 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#000000">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; manifest-src 'self'; connect-src https://nefmkzyslpifuticqffi.supabase.co; base-uri 'none'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; manifest-src 'self'; worker-src 'self'; connect-src https://nefmkzyslpifuticqffi.supabase.co; base-uri 'none'; form-action 'self'">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icone.png"><link rel="apple-touch-icon" href="icone.png">
 <link rel="stylesheet" href="app.css">
 </head>
-<body class="real">
+<body class="clean real">
 <main class="app" aria-label="Escalas Trigo Sul">
 <div class="mini"><i><svg width="22" height="36" viewBox="0 0 56 92" fill="#111" aria-hidden="true"><path d="M28 0c-6 6-6 14 0 20 6-6 6-14 0-20ZM26 34C16 32 11 24 12 18c8 2 13 8 14 16ZM30 34c10-2 15-10 14-16-8 2-13 8-14 16ZM26 50C16 48 11 40 12 34c8 2 13 8 14 16ZM30 50c10-2 15-10 14-16-8 2-13 8-14 16ZM26 66C16 64 11 56 12 50c8 2 13 8 14 16ZM30 66c10-2 15-10 14-16-8 2-13 8-14 16ZM26 20h4v72h-4z"/></svg></i><span>TRIGO SUL</span><button class="out" id="sair" data-a="sair" hidden>Sair</button></div>
 <div id="bar"></div><div class="scr" id="scr"><p class="spin">Abrindo…</p></div><nav class="tabs" id="tabs" aria-label="Telas"></nav>
 </main>
+<div class="sync" id="sync" role="status" hidden>Guardando…</div>
 <div class="toast" id="toast" role="status" hidden></div>
 <noscript>Ative o JavaScript para usar o aplicativo.</noscript>
 <script src="supabase.js"></script>
