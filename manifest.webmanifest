@@ -1,0 +1,17 @@
+{
+ "name": "Escalas Trigo Sul",
+ "short_name": "Escalas",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#000000",
+ "theme_color": "#000000",
+ "lang": "pt-BR",
+ "icons": [
+  {
+   "src": "icone.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
